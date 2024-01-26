@@ -97,7 +97,6 @@ from bs4 import BeautifulSoup
 def parse(soup: BeautifulSoup):
     ...
     # Return the object that the user wants to retrieve, don't use print
-```
 
 ## User Requirement
 {requirement}
