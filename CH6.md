@@ -90,7 +90,6 @@ Answer the question based on the provided context {process}. If the question can
 PROMPT_TEMPLATE = """Please complete the web page crawler parse function to achieve the User Requirement. The parse \
 function should take a BeautifulSoup object as input, which corresponds to the HTML outline provided in the Context.
 
-```python
 from bs4 import BeautifulSoup
 
 # only complete the parse function
@@ -105,9 +104,9 @@ def parse(soup: BeautifulSoup):
 
 The outline of html page to scrabe is show like below:
 
-```tree
+
 {outline}
-```
+
 """
 
 # 辅助函数: 获取html css大纲视图
