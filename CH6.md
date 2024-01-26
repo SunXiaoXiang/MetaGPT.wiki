@@ -90,14 +90,13 @@ Answer the question based on the provided context {process}. If the question can
 PROMPT_TEMPLATE = """Please complete the web page crawler parse function to achieve the User Requirement. The parse \
 function should take a BeautifulSoup object as input, which corresponds to the HTML outline provided in the Context.
 
-```python
+
 from bs4 import BeautifulSoup
 
 # only complete the parse function
 def parse(soup: BeautifulSoup):
     ...
-    # Return the object that the user wants to retrieve, don't use print
-```
+
 
 ## User Requirement
 {requirement}
