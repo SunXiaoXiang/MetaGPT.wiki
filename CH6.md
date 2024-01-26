@@ -316,7 +316,7 @@ if __name__ == "__main__":
     asyncio.run(team.run())
 ```
 
-## 作业1 
+## 作业1 使用llm提取出需要的信息
 ```python
 import asyncio
 from metagpt.actions.action_node import ActionNode
